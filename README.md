@@ -32,6 +32,8 @@ Sistem, müşteri veritabanını (CRM/Google Sheets) günlük olarak tarar. Sipa
 2. n8n panelinizde "Import from File" diyerek dosyayı yükleyin.
 3. Google Sheets, OpenAI, Telegram ve Gmail bağlantılarınızı (Credentials) tanımlayın.
 4. "Active" butonuna basarak sistemi çalıştırın.
-
+5. 
+📞 İletişim & Destek
+Bu proje veya benzer n8n otomasyonları hakkında danışmanlık almak isterseniz: 👉 Web Sitemi Ziyaret Edin: emrahdemirkoc.com 📧 E-posta: emrahdemirkoc@gmail.com
 ---
 *Developed by Emrah Demirkoc*
